@@ -99,7 +99,7 @@ Configuration is loaded from `inkwell.yaml`; every setting is documented in the
 
 ## Quick Start
 
-Prerequisites: Go 1.25+
+Prerequisites: Go 1.27.5+
 
 ```bash
 git clone https://github.com/grantlucas/inkwell.git

@@ -352,7 +352,7 @@ case. See [ADR 0014](../adrs/0014-shield-the-tft-backplane-from-light.md).
 
 If you need to run an unreleased commit or target an architecture
 that the official releases don't cover, you can cross-compile from a
-workstation that has Go 1.25+ installed:
+workstation that has Go 1.27.5+ installed:
 
 ```bash
 git clone https://github.com/grantlucas/inkwell.git

@@ -1,6 +1,6 @@
 module github.com/grantlucas/inkwell
 
-go 1.26.0
+go 1.27.5
 
 require (
 	golang.org/x/image v0.48.0

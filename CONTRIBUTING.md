@@ -4,7 +4,7 @@
 
 ### Prerequisites
 
-- Go 1.25 or later
+- Go 1.27.5 or later
 - `markdownlint-cli` (for linting markdown files)
 
 ### Getting Started
